@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.example.fido2",
+      "sha256_cert_fingerprints": [
+        "D6:70:18:4F:A2:46:3D:D7:D4:FD:92:6E:AF:C5:18:66:F0:6E:D2:4F:8A:D7:6D:0F:A3:E9:7D:6C:01:B2:FB:5C"
+      ]
+    }
+  }
+]
